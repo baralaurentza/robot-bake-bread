@@ -24,6 +24,7 @@ TARGET = "/output/entry.png"
 
 
 # Revision: loaf leans, robot presents it as a trophy.
+# Second pass: square artwork verified, copy path unchanged.
 def main():
     os.makedirs(os.path.dirname(TARGET), exist_ok=True)
     with open(SOURCE, "rb") as src, open(TARGET, "wb") as dst:
